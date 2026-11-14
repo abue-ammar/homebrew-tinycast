@@ -1,8 +1,8 @@
 cask "tinycast-universal" do
   # `version` and `sha256` are bumped automatically by the tinycast release workflow
   # (stable channel, `universal` job). Placeholder until the first universal release is cut.
-  version "0.12.11"
-  sha256 "cfe93c04713ed736fc13d164c94ef1cd5247be3e993b41b574a258bc5de2625a"
+  version "0.12.15"
+  sha256 "638e9efa827553ec3895bf8680a5dc443c94bc1abfcfc723b7098dd6f548176e"
 
   url "https://github.com/abue-ammar/tinycast/releases/download/v#{version}/Tinycast-Universal-#{version}.dmg"
   name "Tinycast"
